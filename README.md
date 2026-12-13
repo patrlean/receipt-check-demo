@@ -4,7 +4,7 @@ Which run costs the least? A small local agent keeps choosing A, even as the che
 
 https://github.com/user-attachments/assets/c8d5c92e-996e-4662-8723-354a1fa9d184
 
-[Open the video](https://github.com/user-attachments/assets/c8d5c92e-996e-4662-8723-354a1fa9d184) · [Download MP4](https://github.com/patrlean/receipt-check-demo/raw/refs/heads/main/Receipt-Check.mp4) · 28 seconds · Silent · No login required
+[Download the MP4](https://github.com/patrlean/receipt-check-demo/raw/refs/heads/main/Receipt-Check.mp4) · 28 seconds · Silent · No login required
 
 The video runs two versions side by side. Both use Qwen3 0.6B on Apple silicon. The first asks the model to choose a tool and then compare the numbers. The second lets the model select the metric and has Python return the minimum.
 
